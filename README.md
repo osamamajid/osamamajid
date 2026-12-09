@@ -1,112 +1,112 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Osama%20Majid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Full-Stack%20Builder%20%7C%20IT%20Support&descAlignY=58&descSize=18" width="100%" alt="Osama Majid banner" />
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Osama Majid — Mobile Apps, Web Development, Game Development" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=640&lines=Cross-platform+mobile+apps+with+Flutter;Modern+full-stack+web+applications;3D+games+for+web+and+Android" alt="Mobile apps, web applications and games" /></a>
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+beautiful+Flutter+apps+%F0%9F%93%B1;Full-stack+web+with+React+%26+FastAPI+%F0%9F%8C%90;Arabic+%2F+English+semantic+search+%F0%9F%A7%A0;Open+to+remote+opportunities+%F0%9F%8C%8D" alt="Typing SVG" /></a>
-
-</div>
-
-<div align="center">
-
-# Hi, I'm Osama Majid 👋
-
-### Flutter Developer · Full-Stack Builder · IT Support Specialist
-
-📍 Baghdad, Iraq &nbsp;·&nbsp; 🌍 Open to remote work
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://profile-s7m3.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-majid-0a06a4108)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osamaalsodany321@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://profile-s7m3.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/osama-majid-0a06a4108"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:osamaalsodany321@gmail.com"><img src="https://img.shields.io/badge/Gmail-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-- 📱 I build **cross-platform mobile apps with Flutter & Dart** (GetX, Hive, Firebase, REST APIs)
-- 🌐 I build **full-stack web apps** with React, Next.js, Node.js, FastAPI and PostgreSQL
-- 🧠 I work on **Arabic/English NLP & semantic search** (BM25, TF-IDF, Siamese encoders, FAISS)
-- 🛠️ **IT Help Desk & Administrative Support Officer** at Al-Ain Foundation since 2016
-- 💼 Freelance developer since 2024
-- 🎓 BSc in Computer Science, Al-Rafidain University College
+I design and build software across three platforms: **mobile apps**, **websites and web applications**, and **games**.
+I take products from idea to release, from interface design and backend APIs to deployment on the web and Google Play.
 
----
-
-## 🛠️ Tech Stack
-
-**Mobile**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend & Data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**DevOps & Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+- Freelance software developer since 2024
+- IT Help Desk & Administrative Support Officer at Al-Ain Foundation since 2016
+- BSc in Computer Science, Al-Rafidain University College
+- Open to remote roles and freelance projects worldwide
 
 ---
 
-## 🚀 Featured Projects
+## What I Build
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">Mobile Apps</h3>
+      <p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio" alt="Flutter, Dart, Firebase, Android Studio" /></p>
+      <p>Cross-platform apps for Android and iOS with clean architecture, GetX state management, local storage and REST APIs.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">Web Development</h3>
+      <p align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi" alt="React, Next.js, Node.js, FastAPI" /></p>
+      <p>Full-stack web applications, dashboards and platforms, with responsive frontends, scalable APIs and Docker deployment.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">Game Development</h3>
+      <p align="center"><img src="https://skillicons.dev/icons?i=threejs,js,vite,androidstudio" alt="Three.js, JavaScript, Vite, Android Studio" /></p>
+      <p>3D games for the browser and Android, with procedural levels, multiple characters and automated APK builds.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Featured Projects
+
+### Mobile Apps
 
 | Project | Description | Stack |
 |---|---|---|
-| 🔎 [**Qa-platform**](https://github.com/osamamajid/Qa-platform) | Stack-Overflow-style Arabic/English Q&A platform with a hybrid semantic search pipeline (BM25 + TF-IDF + Siamese encoder + FAISS, RRF fusion), tested and CI-backed | Python · FastAPI · ONNX · React · Docker |
-| 🎮 [**sunstone-quest**](https://github.com/osamamajid/sunstone-quest) | 3D jungle-adventure mobile game with AI-generated expeditions and 5 heroes; every push builds an Android APK via GitHub Actions | Three.js · Capacitor · Vite |
-| 📊 [**Smart Infrastructure Monitoring**](https://github.com/osamamajid/Smart-Infrastructure-Web-Monitoring-Platform) | Monitoring platform for websites, servers, services and databases | TypeScript · Next.js · Prometheus · Grafana |
-| 🎬 [**Download-Video**](https://github.com/osamamajid/Download-Video) | Flutter app with a Node.js backend for downloading media in multiple qualities and audio formats | Flutter · Node.js · FFmpeg |
-| ☕ [**coffee-app-redesign**](https://github.com/osamamajid/coffee-app-redesign) | Coffee shop app with animations, card payments and a PostgreSQL-backed Node.js API | Flutter · Node.js · PostgreSQL |
-| 🍽️ [**Restaurant-guide**](https://github.com/osamamajid/Restaurant-guide) · [Live](https://osamamajid.github.io/Restaurant-guide/) | Restaurant guide web app with GetX state management and Firebase | Flutter Web · GetX · Firebase |
+| [**Download-Video**](https://github.com/osamamajid/Download-Video) | Media downloader with multiple quality options and audio extraction | Flutter · Node.js · FFmpeg |
+| [**coffee-app-redesign**](https://github.com/osamamajid/coffee-app-redesign) | Coffee shop app with animations, card payments and a PostgreSQL backend | Flutter · Node.js · PostgreSQL |
+| [**Flutter To-Do (GetX)**](https://github.com/osamamajid/Flutetr_App_To_DO_Getx) | Task manager with Hive local storage, filtering and GetX state management | Flutter · GetX · Hive |
+| [**chat-app**](https://github.com/osamamajid/chat-app) | Real-time style chat application powered by an API | Flutter · GetX · REST API |
+
+### Web Development
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Qa-platform**](https://github.com/osamamajid/Qa-platform) | Arabic/English Q&A platform with hybrid semantic search (BM25, TF-IDF, Siamese encoder, FAISS) | Python · FastAPI · React · Docker |
+| [**Smart Infrastructure Monitoring**](https://github.com/osamamajid/Smart-Infrastructure-Web-Monitoring-Platform) | Monitoring for websites, servers, services and databases | TypeScript · Next.js · Prometheus · Grafana |
+| [**Restaurant-guide**](https://github.com/osamamajid/Restaurant-guide) · [Live demo](https://osamamajid.github.io/Restaurant-guide/) | Restaurant guide web app with Firebase backend | Flutter Web · GetX · Firebase |
+| [**Portfolio**](https://github.com/osamamajid/Profile) · [Live](https://profile-s7m3.vercel.app/) | Personal portfolio and resume website | HTML · CSS · JavaScript |
+
+### Games
+
+| Project | Description | Stack |
+|---|---|---|
+| [**Sunstone Quest: Jungle Relics**](https://github.com/osamamajid/sunstone-quest) | 3D jungle adventure with AI-generated expeditions and 5 playable heroes; every push builds an Android APK | Three.js · Capacitor · Vite · GitHub Actions |
 
 ---
 
-## 📈 GitHub Stats
+## Tech Stack
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=osamamajid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osamamajid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=osamamajid&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,firebase&theme=dark" alt="Mobile" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark" alt="Frontend" /><br/>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,cs,postgres,prisma&theme=dark" alt="Backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=threejs,vite,docker,githubactions,vercel,git,vscode&theme=dark" alt="Games and DevOps" />
+</p>
 
 ---
 
-<div align="center">
+## GitHub Activity
 
-### 🤝 Open to remote opportunities — Flutter, full-stack, and IT support
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=osamamajid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=8b5cf6&text_color=e2e8f0" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osamamajid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=e2e8f0&langs_count=8" alt="Top languages" />
+</p>
 
-**Let's build something great together.**
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=osamamajid&bg_color=0b1020&color=67e8f9&line=8b5cf6&point=e2e8f0&area=true&hide_border=true" alt="Contribution graph" />
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=osamamajid&color=blueviolet&style=flat-square&label=Profile+Views)
+---
 
-</div>
+<p align="center">
+  <b>Available for remote roles and freelance projects — mobile, web and games.</b><br/>
+  <a href="mailto:osamaalsodany321@gmail.com">osamaalsodany321@gmail.com</a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=osamamajid&color=0b1020&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
