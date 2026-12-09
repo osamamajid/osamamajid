@@ -1,3 +1,11 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Osama%20Majid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%7C%20Full-Stack%20Builder%20%7C%20IT%20Support&descAlignY=58&descSize=18" width="100%" alt="Osama Majid banner" />
+
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+beautiful+Flutter+apps+%F0%9F%93%B1;Full-stack+web+with+React+%26+FastAPI+%F0%9F%8C%90;Arabic+%2F+English+semantic+search+%F0%9F%A7%A0;Open+to+remote+opportunities+%F0%9F%8C%8D" alt="Typing SVG" /></a>
+
+</div>
+
 <div align="center">
 
 # Hi, I'm Osama Majid 👋
@@ -100,3 +108,5 @@
 ![Profile views](https://komarev.com/ghpvc/?username=osamamajid&color=blueviolet&style=flat-square&label=Profile+Views)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
